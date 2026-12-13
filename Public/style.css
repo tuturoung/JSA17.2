@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    background-color: #3A6EA5;
+    font-family: Tahoma, sans-serif;
+    transition: background-color 0.2s ease;
+}
+
+body.dark-theme {
+    background-color: #111827;
+}
+
+.app-shell {
+    width: min(100%, 480px);
+}
+
+.container {
+    width: 100%;
+    overflow: hidden;
+    background-color: #ece9d8;
+    border: 1px solid #16428b;
+    border-radius: 7px;
+    box-shadow: 2px 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 42px;
+    padding: 8px 16px;
+    color: white;
+    background: linear-gradient(to bottom, #3f8cf3 0%, #245edb 45%, #1246b8 100%);
+    border-bottom: 1px solid #003399;
+    text-shadow: 1px 1px #16428b;
+}
+
+h1 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 24px;
+}
+
+.form input {
+    width: 100%;
+    min-height: 40px;
+    padding: 9px 11px;
+    color: #222;
+    background: #fff;
+    border: 1px solid #8797a8;
+    border-radius: 3px;
+    font: 14px Tahoma, sans-serif;
+}
+
+.form input:focus-visible {
+    outline: 2px solid #245edb;
+    outline-offset: 1px;
+}
+
+.button {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.button button {
+    min-height: 36px;
+    padding: 7px 14px;
+    color: #17283a;
+    background: linear-gradient(#fff 0%, #f5f4ea 45%, #e2dfd0 100%);
+    border: 1px solid #52718f;
+    border-radius: 3px;
+    box-shadow: inset 1px 1px #fff, inset -1px -1px #aaa;
+    font: 13px Tahoma, sans-serif;
+    cursor: pointer;
+}
+
+.button button:first-child {
+    color: #fff;
+    background: linear-gradient(#3f8cf3, #1246b8);
+    border-color: #003399;
+}
+
+.button button:hover {
+    filter: brightness(1.06);
+}
+
+#message {
+    min-height: 18px;
+    margin: 0;
+    font-size: 13px;
+}
+
+@media (max-width: 380px) {
+    .form {
+        padding: 18px;
+    }
+
+    .button {
+        justify-content: stretch;
+    }
+
+    .button button {
+        flex: 1 1 100%;
+    }
+
+    .bar {
+        gap: 10px;
+    }
+}

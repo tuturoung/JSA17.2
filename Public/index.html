@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập hệ thống</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <div class="container">
+            <div class="bar">
+                <h1>ĐĂNG NHẬP HỆ THỐNG</h1>
+            </div>
+            <form class="form" id="auth-form">
+                <input type="text" id="name" placeholder="Nhập tài khoản" aria-label="Tài khoản" autocomplete="username">
+                <input type="password" id="password" placeholder="Nhập mật khẩu" aria-label="Mật khẩu" autocomplete="new-password">
+                <div class="button">
+                    <button type="submit" id="submit-button">Đăng ký</button>
+                    <button type="button" id="mode-button" aria-pressed="false">Đăng nhập</button>
+                    <button type="button" id="theme-button">Đổi màu nền</button>
+                </div>
+                <p id="message" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
